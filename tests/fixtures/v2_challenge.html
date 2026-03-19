@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head><title>Just a moment...</title></head>
+<body>
+<div id="challenge-body-text">
+    <h1>Checking if the site connection is secure</h1>
+    <p>example.com needs to review the security of your connection before proceeding.</p>
+</div>
+<script>
+    window._cf_chl_opt = {
+        "cvId": "2",
+        "cZone": "example.com",
+        "cType": "managed",
+        "cNounce": "12345",
+        "cRay": "abc123def456",
+        "cHash": "hashvalue",
+        "cUPMDTk": "\\/cdn-cgi\\/challenge-platform\\/h\\/g\\/orchestrate\\/jsch\\/v1",
+        "cFPWv": "g",
+        "cTTimeMs": "4000",
+        "cTTProf498": "35",
+        "cRq": {
+            "ru": "aHR0cHM6Ly9leGFtcGxlLmNvbS8=",
+            "ra": "Mozilla/5.0",
+            "rm": "GET",
+            "d": "base64data==",
+            "t": "MTY5MDAwMDAwMA=="
+        },
+        "vc": "testvc123"
+    };
+</script>
+<script>
+    (function(){
+        var cpo = document.createElement('script');
+        cpo.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v1?ray=abc123def456';
+        document.getElementsByTagName('head')[0].appendChild(cpo);
+    })();
+</script>
+<form id="challenge-form" action="/cdn-cgi/l/chk_jschl" method="POST">
+    <input type="hidden" name="r" value="v2tokenvalue123" />
+    <input type="hidden" name="cf_ch_verify" value="plat" />
+</form>
+</body>
+</html>

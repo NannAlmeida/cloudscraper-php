@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Just a moment...</title>
+    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+</head>
+<body>
+<div id="challenge-body-text">
+    <h1>Verify you are human</h1>
+    <p>Please complete the security check to access example.com</p>
+</div>
+<form id="challenge-form" action="/cdn-cgi/l/chk_captcha" method="POST">
+    <div class="cf-turnstile" data-sitekey="0x4AAAAAAADnPIDROrmt1Wwj" data-callback="onTurnstileCallback"></div>
+    <input type="hidden" name="r" value="turnstile_r_token_abc" />
+    <input type="hidden" name="cf_captcha_kind" value="h" />
+</form>
+</body>
+</html>

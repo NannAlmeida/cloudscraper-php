@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head><title>Just a moment...</title></head>
+<body>
+<div id="challenge-body-text">
+    <h1>Verifying you are human. This may take a few seconds.</h1>
+    <p>example.com needs to review the security of your connection before proceeding.</p>
+</div>
+<script>
+    window._cf_chl_opt = {
+        "cvId": "3",
+        "cZone": "example.com",
+        "cType": "managed",
+        "cNounce": "67890",
+        "cRay": "xyz789abc012",
+        "cHash": "v3hashvalue",
+        "cUPMDTk": "\\/cdn-cgi\\/challenge-platform\\/h\\/g\\/orchestrate\\/jsch\\/v3",
+        "cFPWv": "g",
+        "cTTimeMs": "5000"
+    };
+    window._cf_chl_ctx = {
+        "chLog": "filter",
+        "chReq": "challenge",
+        "chC": 0,
+        "chCAS": 0,
+        "oV": 3
+    };
+</script>
+<script>
+    (function(){
+        var cpo = document.createElement('script');
+        cpo.src = '/cdn-cgi/challenge-platform/h/g/orchestrate/jsch/v3?ray=xyz789abc012';
+        document.getElementsByTagName('head')[0].appendChild(cpo);
+    })();
+</script>
+<form id="challenge-form" action="/cdn-cgi/l/chk_jschl" method="POST">
+    <input type="hidden" name="r" value="v3tokenvalue456" />
+    <input type="hidden" name="__cf_chl_rt_tk=" value="rttkvalue789" />
+</form>
+</body>
+</html>
